@@ -1,0 +1,12 @@
+This is a sample document for RAG practice.
+
+Retrieval-Augmented Generation (RAG) is a technique that combines the power of large language models with external knowledge retrieval. It allows models to access and incorporate information from a knowledge base or documents to generate more accurate and contextually relevant responses.
+
+Key components of RAG include:
+- Document Loaders: Tools to load and parse documents from various sources.
+- Text Splitters: Methods to divide large documents into smaller, manageable chunks.
+- Vector Stores: Databases that store vector representations of text for efficient similarity search.
+- Retrievers: Components that fetch relevant documents based on a query.
+- Chat Models: Language models that generate conversational responses, often integrated with retrieval for augmented generation.
+
+In this practice, we will use LangChain to implement these components with Google's Gemini model.
