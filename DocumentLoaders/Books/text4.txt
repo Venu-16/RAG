@@ -1,0 +1,22 @@
+10. Modular RAG Architecture
+
+👉 Refactor code into modules:
+
+ingestion.py
+embedding.py
+retriever.py
+generator.py
+
+💡 They may ask:
+
+Why is this better?
+
+⚡ BONUS: Rapid-Fire Concepts (They WILL ask)
+
+Be ready to answer:
+
+Difference: embedding vs tokenization
+Why cosine similarity?
+FAISS vs Chroma
+Chunk size tradeoff
+What causes hallucination in RAG
